@@ -450,8 +450,4 @@ This project demonstrates the practical application of Big Data Analytics, Machi
 
 
 
----
 
-## License
-
-This project is licensed under the MIT License. Refer to the LICENSE file in the repository for more information.
